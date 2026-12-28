@@ -48,6 +48,11 @@ const {
   <body class="min-h-screen flex flex-col bg-background text-foreground antialiased">
     <slot />
 
+    <script>
+      import { initMarketingAttribution } from "../lib/attribution";
+      initMarketingAttribution();
+    </script>
+
     {/*
       Vercel Web Analytics。
 

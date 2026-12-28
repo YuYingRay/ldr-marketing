@@ -8,9 +8,11 @@ import PricingTable from "@/components/PricingTable.astro";
 import CTABanner from "@/components/CTABanner.astro";
 import type { Lang } from "@/i18n/ui";
 import { useTranslations } from "@/i18n/utils";
+import { buildPricingFaqJsonLd } from "@/lib/faqJsonLd";
 
 const lang: Lang = "ko";
 const t = useTranslations(lang);
+const jsonLd = buildPricingFaqJsonLd(lang);
 
 // as const 让键保持字面量类型，模板字符串才能对上 ui.ts 的键
 const faqNumbers = [1, 2, 3, 4, 5, 6, 7, 8] as const;
@@ -22,6 +24,7 @@ const REFUND_FAQ = 6;
 <PageLayout
   title={t("meta.pricing.title")}
   description={t("meta.pricing.desc")}
+  jsonLd={jsonLd}
   lang={lang}
 >
   <section class="max-w-7xl mx-auto px-4 py-20">
