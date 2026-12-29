@@ -1,0 +1,74 @@
+# LDR — AI Lighting Design Rendering
+
+> Web-based AI lighting design rendering platform that transforms daytime architectural, landscape, urban, and hospitality photographs into photorealistic nightscape visualizations in seconds — without requiring a 3D model.
+
+- Website: https://www.ldr-design.com
+- Web App: https://app.ldr-design.com
+- Sitemap: https://www.ldr-design.com/sitemap-index.xml
+- Support: support@ldr-design.com
+
+## Core Capabilities
+
+- **Day-to-Night Without 3D Modeling**: Upload any daytime photograph (JPG, PNG, WebP up to 20MB) and generate a photorealistic nightscape lighting render in under 60 seconds.
+- **Architectural Structure & Material Fidelity**: Preserves building geometry, architectural context, material properties, and realistic lighting physics.
+- **Semantic Segmentation (HQ-SAM)**: Automatically separates buildings, sky, and vegetation for controlled scene illumination.
+- **Professional Workflows**: Interactive Canvas editor for marking fixture locations and iterative refinement, Chat Agent for lighting design without writing prompts, Channel diagram output (Standard, Large, Pro, Max), and parallel batch generation (5 parallel on Pro and Max).
+- **4K Commercial Output**: Up to 4K (4096px) resolution with no watermark on all paid plans; 1K resolution with watermark on the Free plan.
+
+## Typical Use Cases
+
+- [Architectural Lighting](https://www.ldr-design.com/use-cases/architectural-lighting/): Facade wash and grazing illumination, entry canopies, historic preservation lighting, and competition boards.
+- [Landscape Lighting](https://www.ldr-design.com/use-cases/landscape-lighting/): Garden uplighting, pathway lighting, and water feature illumination.
+- [Urban Night Planning](https://www.ldr-design.com/use-cases/urban-night-planning/): City-scale night environments, bridge illumination, and public realm lighting.
+- [Hospitality Lighting](https://www.ldr-design.com/use-cases/hospitality-lighting/): Hotel facades, resorts, pool decks, rooftop bars, and restaurant ambiance.
+
+## Pricing (Global USD, via Creem Inc.)
+
+### Trial & Monthly Subscriptions
+
+- **Free** ($0 / forever): 3 credits on signup, then 1 free generation per day once credits run out; 1K resolution with watermark; Canvas + Chat available; 7-day history retention.
+- **Mini** ($9 one-time): 5 credits (~5 4K commercial images); 4K no watermark; all features unlocked; credits never expire.
+- **Pro** ($99 / month, Most Popular): 120 credits/month (~120 4K images); batch generation (5 parallel); priority generation queue; 4K no watermark; full feature set; 30-day history retention; cancel anytime.
+- **Max** ($249 / month): 400 credits/month (~400 4K images); batch + priority queue; API access; priority email support; 365-day history retention; cancel anytime.
+
+### One-Time Project Packs (Credits Never Expire)
+
+- **Small** ($59 one-time): 30 credits (~30 4K images); 4K no watermark; Canvas editor + Chat Agent.
+- **Standard** ($129 one-time, Most Popular): 80 credits (~80 4K images); Canvas iterative refinement; all features + Channel diagram.
+- **Large** ($299 one-time): 250 credits (~250 4K images); Canvas + Chat + Channel diagram; priority support response.
+
+### Payment & Refund Notes
+
+- Payment methods: Major credit cards, Apple Pay, and Google Pay (subscriptions and one-time packs); Alipay is available for one-time purchases only.
+- Refunds: One-time packs are non-refundable (credits never expire). New subscribers may be eligible for a 7-day money-back guarantee on their first subscription (see Refund Policy).
+
+## Languages (7 Locales)
+
+- English (default): https://www.ldr-design.com/
+- Simplified Chinese (zh-Hans): https://www.ldr-design.com/zh/
+- Japanese (ja): https://www.ldr-design.com/ja/
+- Korean (ko): https://www.ldr-design.com/ko/
+- German (de): https://www.ldr-design.com/de/
+- Arabic (ar, RTL): https://www.ldr-design.com/ar/
+- Turkish (tr): https://www.ldr-design.com/tr/
+
+## Key Pages
+
+- [Home](https://www.ldr-design.com/)
+- [Pricing & FAQ](https://www.ldr-design.com/pricing/)
+- [Use Cases](https://www.ldr-design.com/use-cases/)
+- [Blog](https://www.ldr-design.com/blog/)
+- [Terms of Service](https://www.ldr-design.com/terms/)
+- [Privacy Policy](https://www.ldr-design.com/privacy/)
+- [Refund Policy](https://www.ldr-design.com/refund/)
+
+## Selected Guides (Blog)
+
+- [The Complete Guide to AI Lighting Design Rendering](https://www.ldr-design.com/blog/complete-guide-ai-lighting-design-rendering/)
+- [Day-to-Night Rendering: Traditional vs AI Workflow](https://www.ldr-design.com/blog/day-to-night-rendering-traditional-vs-ai/)
+- [How to Create Nightscape Renders with AI](https://www.ldr-design.com/blog/how-to-create-nightscape-renders-with-ai/)
+- [5 Lighting Design Visualization Techniques](https://www.ldr-design.com/blog/lighting-design-visualization-techniques/)
+- [Lighting Is About Layers, Not Brightness](https://www.ldr-design.com/blog/lighting-layers-over-brightness/)
+- [Night Rendering Prompt Template](https://www.ldr-design.com/blog/night-rendering-prompt-template/)
+- [Night Rendering Without Writing Prompts](https://www.ldr-design.com/blog/night-rendering-without-writing-prompts/)
+- [Why AI Edits Get Blurrier](https://www.ldr-design.com/blog/why-ai-edits-get-blurrier/)
