@@ -1,0 +1,54 @@
+# CI 门禁：PR 与 push main 自动校验 vercel.json、运行 Astro 静态构建（含 src/i18n/validate.ts 多语断言）
+# 及核心构建产物（sitemap + 7 语首页），防止配置语法错误或构建回归合入主干。
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Validate vercel.json
+        run: node -e "JSON.parse(require('node:fs').readFileSync('vercel.json', 'utf8'))"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build site
+        run: npm run build
+
+      - name: Verify build artifacts
+        run: |
+          set -euo pipefail
+          for f in \
+            dist/sitemap-index.xml \
+            dist/index.html \
+            dist/zh/index.html \
+            dist/ja/index.html \
+            dist/ko/index.html \
+            dist/de/index.html \
+            dist/ar/index.html \
+            dist/tr/index.html; do
+            if [ ! -s "$f" ]; then
+              echo "Missing or empty build artifact: $f" >&2
+              exit 1
+            fi
+          done
